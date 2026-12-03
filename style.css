@@ -1,0 +1,30 @@
+:root {
+  --bg: #0d0a14; --card: #1a1524; --text: #f5f2fa; --muted: #a59fb3;
+  --accent: #ff4f8b; --accent2: #6a38ff; --line: #2b2438;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #faf8fd; --card: #ffffff; --text: #17121f; --muted: #6b6478; --line: #e7e2ef; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+header { padding: 56px 0 24px; text-align: center; }
+header img.icon { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 12px 36px rgba(106,56,255,.35); }
+h1 { font-size: 44px; line-height: 1.1; margin: 20px 0 8px; letter-spacing: -0.02em; }
+.tag { font-size: 21px; color: var(--muted); margin: 0 0 20px; }
+.grad { background: linear-gradient(120deg, var(--accent2), var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+nav { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; font-size: 15px; }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 36px 0; }
+.shots img { width: 100%; border-radius: 18px; display: block; }
+@media (max-width: 640px) { .shots { grid-template-columns: repeat(2, 1fr); } h1 { font-size: 36px; } }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 40px; }
+.f { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+.f b { display: block; margin-bottom: 4px; }
+.f span { color: var(--muted); font-size: 15px; }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px 28px 12px; margin: 28px 0 40px; }
+article h2 { margin-top: 26px; font-size: 21px; }
+article h2:first-child { margin-top: 0; }
+.muted { color: var(--muted); }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 10px 0 48px; }
